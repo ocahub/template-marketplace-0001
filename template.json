@@ -13,6 +13,7 @@
     "Conteúdo",
     "Marketplace"
   ],
+  "email": {"layout": "FAIXA", "header": "mossDark", "page": "cream", "accent": "clay", "ink": "ink"},
   "theme": {
     "palettes": [
       {
